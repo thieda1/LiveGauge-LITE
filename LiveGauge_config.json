@@ -1,0 +1,10 @@
+{
+  "screen1_gauges": {
+    "top_left": "intake_temp",
+    "center_left": "voltage",
+    "bottom_left": "coolant_temp",
+    "top_right": "rpm",
+    "bottom_right": "speed",
+    "fuel_bar": "fuel_level"
+  }
+}

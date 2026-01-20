@@ -1,0 +1,30 @@
+# LiveGauge Dashboard LITE - Python Dependencies
+# ============================================
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+pygame>=2.0.0        # Graphics and display
+obd>=0.7.1          # OBD2 communication
+pyserial>=3.5       # Serial port communication
+
+# Optional dependencies
+# ---------------------
+# Uncomment if needed
+
+# For better Bluetooth support on Linux
+# pybluez>=0.23
+
+# Development dependencies (optional)
+# ------------------------------------
+# Uncomment for development
+
+# Code formatting
+# black>=22.0.0
+
+# Linting
+# flake8>=4.0.0
+# pylint>=2.12.0
+
+# Testing
+# pytest>=7.0.0
+# pytest-cov>=3.0.0
